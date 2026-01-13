@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Aplicaciones Ofimáticas</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: "Segoe UI", sans-serif;
+    background-color: #efe6cf;
+}
+
+header {
+    text-align: center;
+    padding: 30px 20px 10px;
+    color: #2f5d7c;
+}
+header h1 {
+    font-size: 26px;
+    margin: 0;
+}
+
+nav {
+    margin: 30px auto;
+    width: fit-content;
+}
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 10px;
+}
+
+nav li a {
+    display: block;
+    padding: 15px 18px;
+    text-align: center;
+    text-decoration: none;
+    background-color: #d7eef7;
+    color: #1f4e68;
+    font-weight: 600;
+    border-radius: 6px;
+    border: 1px solid #6a6a6a;
+    transition: 0.3s;
+}
+
+nav li a:hover {
+    background-color: #4fa3c7;
+    color: white;
+    transform: scale(1.08);
+}
+
+.contenido {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 35px;
+    background-color: white;
+    border-radius: 14px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.18);
+}
+
+.tarjeta {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 25px;
+    margin-bottom: 30px;
+    border-radius: 14px;
+    box-shadow: 0 5px 14px rgba(0,0,0,0.15);
+}
+
+.tarjeta img {
+    width: 70px;
+}
+
+.tarjeta h3 {
+    margin-top: 0;
+    margin-bottom: 10px;
+    color: #1f4e68;
+}
+
+.word {
+    background-color: #eef6fb;
+}
+
+.excel {
+    background-color: #f0fbf4;
+    flex-direction: row-reverse;
+}
+
+.powerpoint {
+    background-color: #fff4ee;
+}
+
+.gif-contenedor {
+    text-align: center;
+    margin-top: 40px;
+}
+
+.gif-contenedor img {
+    width: 320px;
+    border-radius: 14px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.25);
+}
+
+@media (max-width: 900px) {
+    nav ul {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .tarjeta {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Aplicaciones Ofimáticas</h1>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="introduccion.html">Introducción</a></li>
+        <li><a href="objetivos.html">Objetivos</a></li>
+        <li><a href="descripcion-general.html">Descripción General</a></li>
+        <li><a href="aplicaciones-ofimaticas.html">Aplicaciones Ofimáticas</a></li>
+        <li><a href="conclusiones.html">Conclusiones</a></li>
+        <li><a href="practica.html">Práctica</a></li>
+    </ul>
+</nav>
+
+<section class="contenido">
+    <div class="tarjeta word">
+        <img src="images/word.jpg" alt="Microsoft Word">
+        <div>
+            <h3>Microsoft Word</h3>
+            <p>
+                Programa ofimático que se utiliza para crear, editar y dar formato
+                a documentos de texto, como tareas, informes y cartas.
+            </p>
+        </div>
+    </div>
+    <div class="tarjeta excel">
+        <img src="images/excel.jpg" alt="Microsoft Excel">
+        <div>
+            <h3>Microsoft Excel</h3>
+            <p>
+                Aplicación ofimática que permite trabajar con hojas de cálculo,
+                realizar cálculos, organizar datos y elaborar tablas y gráficos.
+            </p>
+        </div>
+    </div>
+    <div class="tarjeta powerpoint">
+        <img src="images/point.jpg" alt="Microsoft PowerPoint">
+        <div>
+            <h3>Microsoft PowerPoint</h3>
+            <p>
+                Herramienta de ofimática utilizada para crear presentaciones mediante
+                diapositivas, combinando texto, gráficos, imágenes y animaciones.
+            </p>
+        </div>
+    </div>
+    <div class="gif-contenedor">
+        <img src="images/gif-descri.gif" alt="Gif sobre ofimática">
+    </div>
+
+</section>
+
+</body>
+</html>
+	

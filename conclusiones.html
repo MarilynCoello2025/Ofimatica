@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Conclusiones</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: "Segoe UI", sans-serif;
+    background-color: #efe6cf;
+}
+
+header {
+    text-align: center;
+    padding: 30px 20px 10px;
+    color: #2f5d7c;
+}
+
+header h1 {
+    font-size: 26px;
+    margin: 0;
+}
+
+nav {
+    margin: 30px auto;
+    width: fit-content;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 10px;
+}
+
+nav li a {
+    display: block;
+    padding: 15px 18px;
+    text-align: center;
+    text-decoration: none;
+    background-color: #d7eef7;
+    color: #1f4e68;
+    font-weight: 600;
+    border-radius: 6px;
+    border: 1px solid #6a6a6a;
+    transition: 0.3s;
+}
+
+nav li a:hover {
+    background-color: #4fa3c7;
+    color: white;
+    transform: scale(1.08);
+}
+
+.contenido {
+    max-width: 950px;
+    margin: 40px auto;
+    padding: 35px;
+    background-color: white;
+    border-radius: 14px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.18);
+}
+
+.bloque {
+    margin-bottom: 40px;
+    padding: 25px;
+    border-left: 6px solid #4fa3c7;
+    background-color: #f7fbfd;
+    border-radius: 10px;
+}
+
+.bloque h2 {
+    margin-top: 0;
+    color: #1f4e68;
+}
+
+.bloque ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.bloque li {
+    margin-bottom: 10px;
+    padding-left: 28px;
+    position: relative;
+}
+
+.bloque li::before {
+    content: "✔";
+    position: absolute;
+    left: 0;
+    color: #2f8f46;
+    font-weight: bold;
+}
+
+.imagenes-conclusiones {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 35px;
+    flex-wrap: wrap;
+}
+
+.imagenes-conclusiones img {
+    width: 380px;
+    border-radius: 14px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.25);
+    transition: transform 0.4s ease;
+}
+
+.imagenes-conclusiones img:hover {
+    transform: scale(1.05);
+}
+
+@media (max-width: 900px) {
+    nav ul {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .imagenes-conclusiones img {
+        width: 100%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Conclusiones</h1>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="introduccion.html">Introducción</a></li>
+        <li><a href="objetivos.html">Objetivos</a></li>
+        <li><a href="descripcion-general.html">Descripción General</a></li>
+        <li><a href="aplicaciones-ofimaticas.html">Aplicaciones Ofimáticas</a></li>
+        <li><a href="conclusiones.html">Conclusiones</a></li>
+        <li><a href="practica.html">Práctica</a></li>
+    </ul>
+</nav>
+
+<section class="contenido">
+
+    <div class="bloque">
+        <h2>¿Qué aprendiste o qué demuestra el éxito del proyecto?</h2>
+        <ul>
+            <li>Se aplicaron conocimientos de diseño y desarrollo web con fines educativos.</li>
+            <li>El sitio web demostró ser una herramienta útil para el aprendizaje de la ofimática.</li>
+            <li>La información clara y organizada facilita la comprensión de Word, Excel y PowerPoint.</li>
+        </ul>
+    </div>
+
+    <div class="bloque">
+        <h2>Impacto educativo del sitio web</h2>
+        <ul>
+            <li>Fortalece las competencias digitales en estudiantes y usuarios.</li>
+            <li>Promueve el aprendizaje autodirigido mediante recursos visuales.</li>
+            <li>Facilita el acceso a contenidos básicos de ofimática desde cualquier dispositivo.</li>
+        </ul>
+    </div>
+    <div class="imagenes-conclusiones">
+        <img src="images/conclusiones1.png" alt="Conclusiones">
+        <img src="images/conclusiones2.jpg" alt="conclusiones">
+    </div>
+
+</section>
+
+</body>
+</html>

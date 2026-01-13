@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Acceso</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "Segoe UI", Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background: linear-gradient(135deg, #74ebd5, #9face6);
+        }
+
+        .box {
+            background: white;
+            padding: 30px 25px;
+            border-radius: 15px;
+            text-align: center;
+            width: 300px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            animation: aparecer 0.8s ease;
+        }
+
+        @keyframes aparecer {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        h3, h2 {
+            margin-bottom: 15px;
+            color: #333;
+        }
+
+        input {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #ccc;
+            border-radius: 8px;
+            font-size: 16px;
+            outline: none;
+            transition: border-color 0.3s, box-shadow 0.3s;
+        }
+
+        input:focus {
+            border-color: #4CAF50;
+            box-shadow: 0 0 8px rgba(76, 175, 80, 0.4);
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            margin-top: 15px;
+            background: linear-gradient(135deg, #4CAF50, #43a047);
+            color: white;
+            border: none;
+            border-radius: 10px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+        }
+
+        .error {
+            color: red;
+            margin-top: 10px;
+            animation: sacudir 0.4s;
+        }
+
+        @keyframes sacudir {
+            0% { transform: translateX(0); }
+            25% { transform: translateX(-5px); }
+            50% { transform: translateX(5px); }
+            75% { transform: translateX(-5px); }
+            100% { transform: translateX(0); }
+        }
+
+        .bienvenida {
+            animation: aparecer 1s ease;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="box" id="login">
+        <h3>🔒 Acceso seguro</h3>
+
+        <input 
+            type="password" 
+            id="clave" 
+            placeholder="Ingrese su contraseña"
+            onkeydown="enterPresionado(event)"
+        >
+
+        <button onclick="validar()">Entrar</button>
+
+        <div class="error" id="error"></div>
+    </div>
+
+    <div class="box bienvenida" id="bienvenida" style="display:none;">
+        <h2>✨ Bienvenido José</h2>
+        <p>Redirigiendo...</p>
+    </div>
+
+    <script>
+        function validar() {
+            const clave = document.getElementById("clave").value;
+            const error = document.getElementById("error");
+
+            if (clave === "Jose") {
+                document.getElementById("login").style.display = "none";
+                document.getElementById("bienvenida").style.display = "block";
+
+                setTimeout(() => {
+                    window.location.href = "introduccion.html";
+                }, 3000);
+            } else {
+                error.textContent = "❌ Contraseña incorrecta";
+            }
+        }
+
+        function enterPresionado(event) {
+            if (event.key === "Enter") {
+                validar();
+            }
+        }
+    </script>
+
+</body>
+</html>
+
+
+
+

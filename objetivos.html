@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Objetivos</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: "Segoe UI", sans-serif;
+    background-color: #efe6cf;
+}
+
+header {
+    text-align: center;
+    padding: 30px 20px 10px;
+    color: #2f5d7c;
+}
+
+header h1 {
+    font-size: 26px;
+    margin: 0;
+}
+
+nav {
+    margin: 30px auto;
+    width: fit-content;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 10px;
+}
+
+nav li a {
+    display: block;
+    padding: 15px 18px;
+    text-align: center;
+    text-decoration: none;
+    background-color: #d7eef7;
+    color: #1f4e68;
+    font-weight: 600;
+    border-radius: 6px;
+    border: 1px solid #6a6a6a;
+    transition: 0.3s;
+}
+
+nav li a:hover {
+    background-color: #4fa3c7;
+    color: #ffffff;
+    transform: scale(1.08);
+}
+
+.contenido {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+}
+
+.objetivo-general {
+    background-color: #e8f4fb;
+    padding: 20px;
+    border-left: 6px solid #4fa3c7;
+    border-radius: 8px;
+    margin-bottom: 30px;
+}
+
+.objetivo-general h2 {
+    color: #1f4e68;
+    margin-top: 0;
+}
+
+.objetivos-especificos h3 {
+    color: #1f4e68;
+    margin-bottom: 15px;
+}
+
+.objetivos-lista {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 15px;
+}
+
+.objetivo-item {
+    background-color: #f7fbfe;
+    border-radius: 8px;
+    padding: 15px 18px;
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.objetivo-item:hover {
+    transform: translateY(-5px);
+}
+
+.icono {
+    background-color: #4fa3c7;
+    color: white;
+    font-weight: bold;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+
+.gif-objetivo {
+    margin-top: 40px;
+    text-align: center;
+}
+
+.gif-objetivo img {
+    max-width: 450px;
+    width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.25);
+}
+
+@media (max-width: 900px) {
+    nav ul {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Objetivos</h1>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="introduccion.html">Introducción</a></li>
+        <li><a href="objetivos.html">Objetivos</a></li>
+        <li><a href="descripcion-general.html">Descripción General</a></li>
+        <li><a href="aplicaciones-ofimaticas.html">Aplicaciones Ofimáticas</a></li>
+        <li><a href="conclusiones.html">Conclusiones</a></li>
+        <li><a href="practica.html">Práctica</a></li>
+    </ul>
+</nav>
+
+<section class="contenido">
+
+    <div class="objetivo-general">
+        <h2>Objetivo General</h2>
+        <p>
+            Desarrollar un sitio web educativo denominado <b>“Introducción a la Ofimática”</b>
+            que facilite el acceso a información clara, organizada y accesible sobre la ofimática
+            y el uso básico de Microsoft Word, Excel y PowerPoint, fortaleciendo las competencias
+            digitales de los usuarios.
+        </p>
+    </div>
+
+
+    <div class="objetivos-especificos">
+        <h3>Objetivos Específicos</h3>
+
+        <div class="objetivos-lista">
+            <div class="objetivo-item">
+                <div class="icono">✓</div>
+                <p>Organizar y estructurar contenidos educativos sobre ofimática y aplicaciones ofimáticas.</p>
+            </div>
+
+            <div class="objetivo-item">
+                <div class="icono">✓</div>
+                <p>Diseñar un sitio web con navegación sencilla, clara e intuitiva.</p>
+            </div>
+
+            <div class="objetivo-item">
+                <div class="icono">✓</div>
+                <p>Implementar el sitio utilizando tecnologías web como HTML, CSS y JavaScript.</p>
+            </div>
+
+            <div class="objetivo-item">
+                <div class="icono">✓</div>
+                <p>Incorporar imágenes, gráficos y recursos visuales con fines educativos.</p>
+            </div>
+
+            <div class="objetivo-item">
+                <div class="icono">✓</div>
+                <p>Integrar encuestas mediante Google Forms para apoyar el aprendizaje y análisis de conocimientos.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="gif-objetivo">
+        <img src="images/gif-objetivo.gif" alt="Objetivos de la Ofimática">
+    </div>
+
+</section>
+
+</body>
+</html>
